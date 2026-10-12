@@ -77,12 +77,12 @@ int main() {
         pushBack(&L, x);
     }
 
-    printf("До:    ");
+    printf("Before: ");
     printList(L);
 
     swapPairs(L);
 
-    printf("После: ");
+    printf("After: ");
     printList(L);
 
     freeList(L);
